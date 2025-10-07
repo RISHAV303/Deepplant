@@ -1,0 +1,86 @@
+.footer {
+  background-color: #2C2A2A;
+  padding: 0 60px 20px 60px;
+  position: relative;
+  font-family: "Poppins", sans-serif;
+}
+.footer-top {
+    padding-top: 50px;
+}
+
+.footer a {
+  color: #f1f1f1;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.footer a:hover {
+  color: #00ff88;
+}
+
+.footer .social-icons a {
+  font-size: 1.4rem;
+}
+
+.footer-logo {
+  height: auto;
+}
+
+.footer-bottom {
+  border-color: rgba(255, 255, 255, 0.2) !important;
+  font-size: 0.9rem;
+  color: #d1d1d1;
+}
+
+.scroll-top-btn {
+  position: absolute;
+  bottom: 30px;
+  right: 20px;
+  background-color: #d5ffe3;
+  color: black;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.scroll-top-btn:hover {
+  background-color: #b2f5c8;
+}
+
+@media (max-width: 768px) {
+  .footer {
+    padding: 0 20px 50px;
+    text-align: start;
+  }
+  .footer-top {
+    flex-direction: column-reverse;
+    text-align: start;
+    gap: 2rem;
+  }
+  .footer-bottom {
+    flex-direction: column-reverse;
+  }
+
+  .small {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 30px;
+    font-size: 16px;
+    font-weight: 400;
+  }
+
+  .footer-logo {
+    max-height: 103px;
+    margin-top: 20px;
+  }
+  .scroll-top-btn {
+    bottom: 20px;
+    right: 10px;
+  }
+  
+
+
+}

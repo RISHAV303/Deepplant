@@ -1,0 +1,66 @@
+.solution-section {
+  background-color: #2C2A2A;  
+  color: white;
+  padding: 80px 60px;
+  margin: 0;
+}
+
+
+
+.solution-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 7rem;
+}
+
+.solution-title {
+  font-size: 30px;
+  font-weight: 400;
+  flex: 1;
+}
+
+.solution-text {
+  font-size: 40px;
+  line-height: 1.2;
+}
+
+.solution-text p {
+  font-weight: 200;
+}
+
+.solution-btn {
+  background-color: #dcffda;
+  color: #303134;
+  border: none;
+  font-size: 18px;
+  font-weight: 400;
+  padding: 4px 25px;
+  border-radius: 8px;
+}
+
+.solution-text p span {
+  font-weight: 400;
+}
+
+@media (max-width: 768px) {
+  .solution-content {
+    flex-direction: column;
+    text-align: start;
+    gap: 0;
+  }
+  .solution-section {
+    padding: 100px 20px;
+  }
+
+  .solution-title {
+    font-size: 30px;
+  }
+
+  .solution-text {
+    font-size: 30px;
+    line-height: 1.1em;
+    padding: 0;
+  }
+}
+

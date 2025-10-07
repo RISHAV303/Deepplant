@@ -1,0 +1,68 @@
+.mission-section {
+  background-color: #2C2A2A;  
+  color: white;
+  padding: 80px 60px;
+  margin: 0;
+}
+
+
+
+.mission-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 7rem;
+}
+
+.mission-title {
+  font-size: 30px;
+  font-weight: 400;
+  flex: 1;
+}
+
+.mission-text {
+  font-size: 40px;
+  /* font-weight: lighter; */
+  line-height: 1.2;
+}
+
+.mission-text p {
+  font-weight: 200;
+}
+
+.mission-btn {
+  background-color: #dcffda;
+  color: #303134;
+  border: none;
+  font-size: 18px;
+  font-weight: 500;
+  padding: 4px 25px;
+  border-radius: 8px;
+}
+
+.mission-text p span {
+  font-weight: 400;
+}
+
+@media (max-width: 768px) {
+
+  .mission-content {
+    flex-direction: column;
+    text-align: start;
+    gap: 0;
+  }
+  .mission-section {
+    padding: 100px 20px;
+  }
+
+  .mission-title {
+    font-size: 25px;
+  }
+
+  .mission-text {
+    font-size: 29px;
+    line-height: 1.1em;
+    padding: 0;
+  }
+}
+

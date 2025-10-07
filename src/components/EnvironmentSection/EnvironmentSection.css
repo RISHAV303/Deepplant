@@ -1,0 +1,63 @@
+.environment-section {
+  background-color: #2c2a2a;
+  color: white;
+}
+
+.environment-container {
+  padding: 0 60px;
+  gap: 7rem;
+}
+
+.environment-content {
+  display: flex;
+  justify-content: space-between;
+  gap: 5rem;
+  flex-direction: row;
+}
+
+.title {
+  font-size: 30px;
+  font-weight: 400;
+}
+
+.lead span {
+  font-weight: 400;
+}
+
+.lead {
+  font-size: 20px;
+  font-weight: 200;
+  line-height: 1.2;
+}
+
+.video-wrapper video {
+  object-fit: cover;
+  height: 100%;
+  width: 100%;
+}
+
+
+@media (max-width: 768px) {
+  .environment-section {
+    padding: 20px 20px;
+  }
+
+  .environment-container {
+    padding: 0;
+    gap: 3rem;
+  }
+
+  .environment-content {
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+  .title {
+    font-size: 24px;
+  }
+
+  .lead {
+    font-size:20px;
+    line-height: 1.4;
+  }
+}

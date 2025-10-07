@@ -1,0 +1,57 @@
+.research-container {
+  /* height: 80vh; */
+  padding: 30px 0 200px 0;
+  background-color: #585f56;
+}
+
+.black-box {
+  width: 60%;
+  border-radius: 15px;
+  background-color: #2c2a2a;
+  padding: 50px;
+  margin: 50px 0 0 50px;
+}
+
+.black-box-content {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.research-title {
+  font-size: 40px;
+  color: white;
+}
+
+.text-box {
+  color: white;
+  font-size: 20px;
+}
+
+.text-box p {
+  margin: 10px 0;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .research-container {
+    padding: 30px;
+  }
+
+  .black-box {
+    width: 100%;
+    padding: 50px 25px;
+    margin: 0;
+  }
+  .black-box-content {
+    flex-direction: column;
+  }
+
+  .research-title {
+    font-size: 40px;
+  }
+
+  .text-box {
+    font-size: 20px;
+  }
+}
